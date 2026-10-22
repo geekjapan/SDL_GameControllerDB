@@ -1,0 +1,26 @@
+{
+  "project": "SDL_GameControllerDB",
+  "source_commit": "7988b5e84c31616200ee2ffd2347386c6b3165a8",
+  "source_tree_dirty": false,
+  "semantic_files": [
+    ".github/workflows/check.yml",
+    "README.md",
+    "gamecontrollerdb.txt",
+    "mapping_guide.png"
+  ],
+  "pending_files": [],
+  "ast_status": "extracted",
+  "semantic_token_usage": "Native Codex session; per-project token usage unavailable. No separate inference API was used.",
+  "validation_issues": [],
+  "unresolved_edge_count": 0,
+  "body_reuse": [],
+  "warnings": [
+    "Read all 2,240 lines (2,228 mapping records). Compact extraction includes five platform totals and twelve high-frequency controller models; the file contains 941 distinct mapping names, so less frequent device names and individual GUID/button-axis assignments are not enumerated as separate graph entities."
+  ],
+  "unclassified_count": 1,
+  "excluded_or_conversion_failed": [],
+  "scope": "All Graphify-supported files discovered in this project; unsupported file extensions, ignored build/dependency directories and sensitive-name exclusions are not claimed as parsed.",
+  "unreadable_sources": [],
+  "media": [],
+  "office_conversions": []
+}
